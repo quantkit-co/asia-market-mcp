@@ -1,0 +1,46 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "asia-market-mcp"
+version = "0.3.1"  # keep in sync with config.py SERVER_VERSION
+description = "A-share, Hong Kong, and US market data via MCP: unofficial, may be delayed, for information only — not financial advice."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [{ name = "QuantKit", email = "contact@quantkit.co" }]
+keywords = ["mcp", "market-data", "a-share", "hong-kong", "stocks", "fastmcp"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Financial and Insurance Industry",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Office/Business :: Financial :: Investment",
+]
+dependencies = [
+  "fastmcp>=2.0",
+  "requests>=2.31",
+  "tzdata",
+  "yfinance>=0.2.40",
+]
+
+[project.urls]
+Homepage = "https://quantkit.co/mcp"
+Repository = "https://github.com/quantkit-co/asia-market-mcp"
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+asia-market-mcp = "server:main"
+
+[tool.hatch.build.targets.wheel]
+include = ["server.py", "data_sources.py", "config.py", "market_calendar.py"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

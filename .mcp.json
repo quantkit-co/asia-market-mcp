@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "asia-market-data": {
+      "type": "http",
+      "url": "https://mcp.quantkit.co/mcp"
+    }
+  }
+}

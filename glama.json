@@ -1,0 +1,7 @@
+{
+  "maintainers": ["quantkit-bot"],
+  "description": "Stock quotes, batch quotes, and K-line (candlestick) data for A-share (Shanghai/Shenzhen), Hong Kong, and US markets. Unofficial, may be delayed, for information only — not financial advice.",
+  "tools": ["stock_quote", "stock_quote_batch", "kline", "market_status", "market_summary"],
+  "license": "MIT",
+  "environmentVariables": {}
+}

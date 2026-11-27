@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "co.quantkit/asia-market-mcp",
+  "title": "Asia Market Data",
+  "description": "A-share/HK/US data: unofficial, may be delayed, for information only — not financial advice.",
+  "version": "0.3.1",
+  "websiteUrl": "https://quantkit.co/mcp",
+  "repository": {
+    "source": "github",
+    "url": "https://github.com/quantkit-co/asia-market-mcp"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.quantkit.co/mcp"
+    }
+  ]
+}
